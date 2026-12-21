@@ -1,5 +1,5 @@
 # Datastore Server
-Datastore Server is a sample application used to simulate an in-memory key/value datastore server that supports transactions. The Datastore server should be able to support multiple clients.
+Datastore Server is a sample application used to simulate an in-memory key/value datastore server that supports transactions. The Datastore server supports multiple clients.
 
 ## Design Choices and Assumptions
 1. Datastore needs a way to associate a transaction ID for each transaction. 
